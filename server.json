@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "link.obfus/utility-grid",
+  "description": "31 deterministic developer tools on a lean, machine-payable MCP endpoint.",
+  "version": "1.0.0",
+  "websiteUrl": "https://obfus.link",
+  "repository": {
+    "url": "https://github.com/subether-labs/obfus-link-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://obfus.link/mcp"
+    }
+  ]
+}

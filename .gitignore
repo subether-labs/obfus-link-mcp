@@ -1,0 +1,5 @@
+# Never commit the DNS-verification private key
+key.pem
+*.pem
+.env
+.DS_Store
